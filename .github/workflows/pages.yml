@@ -43,5 +43,21 @@ jobs:
         with:
           path: _site
 
-      - id: deployment
+      # deploy-pages findet das gerade hochgeladene Artefakt gelegentlich
+      # noch nicht ("No artifacts named github-pages"). Dann kurz warten
+      # und ein zweites Mal versuchen.
+      - id: deploy_first
         uses: actions/deploy-pages@v4
+        continue-on-error: true
+
+      - name: Kurz warten vor zweitem Versuch
+        if: steps.deploy_first.outcome == 'failure'
+        run: sleep 30
+
+      - id: deploy_retry
+        if: steps.deploy_first.outcome == 'failure'
+        uses: actions/deploy-pages@v4
+
+      - id: deployment
+        name: Seiten-URL übernehmen
+        run: echo "page_url=${{ steps.deploy_first.outputs.page_url || steps.deploy_retry.outputs.page_url }}" >> "$GITHUB_OUTPUT"
