@@ -2,7 +2,7 @@
  "season": "2026/27",
  "competitionId": "2014",
  "seasonYear": "2027",
- "updatedAt": "2026-11-20T20:27:03Z",
+ "updatedAt": "2026-12-14T14:18:31Z",
  "asOf": "Ligaphase beendet",
  "dataSource": "uefa",
  "source": [
@@ -3723,6 +3723,21 @@
    "winner": null
   },
   {
+   "id": "2050904",
+   "round": "PR_PLAY_OFF",
+   "leg": 2,
+   "date": "2027-03-28",
+   "kickoff": "2027-03-28T16:00:00Z",
+   "status": "UPCOMING",
+   "home": "DEN",
+   "away": "BIH",
+   "hs": null,
+   "as": null,
+   "aggregate": null,
+   "penalties": null,
+   "winner": null
+  },
+  {
    "id": "2050907",
    "round": "PR_PLAY_OFF",
    "leg": 2,
@@ -3761,21 +3776,6 @@
    "status": "UPCOMING",
    "home": "FRA",
    "away": "ESP",
-   "hs": null,
-   "as": null,
-   "aggregate": null,
-   "penalties": null,
-   "winner": null
-  },
-  {
-   "id": "2050904",
-   "round": "PR_PLAY_OFF",
-   "leg": 2,
-   "date": "2027-03-28",
-   "kickoff": "2027-03-28T18:45:00Z",
-   "status": "UPCOMING",
-   "home": "DEN",
-   "away": "BIH",
    "hs": null,
    "as": null,
    "aggregate": null,
